@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+*.key
+credentials
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Made by the demos
+*.wav
+*.zip
